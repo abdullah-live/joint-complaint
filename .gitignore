@@ -1,0 +1,31 @@
+# dependencies and builds
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# personal data must never be committed
+/data/
+/exports/
+*.pdf
+
+# tests
+coverage/
+test-results/
+playwright-report/
+
+# tooling
+.vercel/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+npm-debug.log*
