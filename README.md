@@ -1,5 +1,7 @@
 # Joint Complaint
 
+[![CI](https://github.com/abdullah-live/joint-complaint/actions/workflows/ci.yml/badge.svg)](https://github.com/abdullah-live/joint-complaint/actions/workflows/ci.yml)
+
 Write a joint complaint to a landlord or public authority, share one link, collect signatures, and download everything as one PDF. Self-hosted, in English and German.
 
 | Signing | Organising |
