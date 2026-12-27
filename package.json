@@ -23,7 +23,7 @@
     "@fontsource/dm-sans": "6.0.0",
     "@fontsource/lora": "6.0.0",
     "jspdf": "^4.2.1",
-    "mongodb": "7.10",
+    "mongodb": "8.0",
     "next": "^16.5.3",
     "qrcode": "1.5",
     "react": "^19.3.1",
