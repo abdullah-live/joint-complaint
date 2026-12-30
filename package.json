@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Self-hosted app for writing joint complaints to authorities or landlords and collecting signatures.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22.12"

@@ -138,6 +138,6 @@ Tests use a throwaway database and never read your `.env.local` database.
 - **A drawn signature is a simple electronic signature.** Some procedures require handwritten signatures or an official form. Ask the recipient first.
 - The app does not verify who signs. This project is not legal advice.
 
-## Font licence
+## Licence
 
-The bundled Noto Sans font is under the [SIL Open Font License](public/fonts/OFL.txt).
+[MIT](LICENSE). The bundled Noto Sans font is under the [SIL Open Font License](public/fonts/OFL.txt).
