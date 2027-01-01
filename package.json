@@ -21,8 +21,8 @@
   },
   "dependencies": {
     "@fontsource/dm-mono": "6.0.0",
-    "@fontsource/dm-sans": "6.0.0",
-    "@fontsource/lora": "6.0.0",
+    "@fontsource/dm-sans": "6.0.1",
+    "@fontsource/lora": "6.0.1",
     "jspdf": "^4.2.1",
     "mongodb": "7.10",
     "next": "^16.5.3",
